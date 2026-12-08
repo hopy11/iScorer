@@ -1,7 +1,7 @@
 {
   "status": "approved",
   "publisher": "大熊猫侯佩|PandaHopy",
-  "effectiveDate": "2026-12-12",
+  "effectiveDate": "2026-12-08",
   "websiteBaseURL": "https://hopy11.github.io/iScorer/",
   "appCatalogModified": false,
   "documents": [
@@ -11,11 +11,11 @@
       "localizations": {
         "zh-Hans": {
           "url": "https://hopy11.github.io/iScorer/privacy.zh-Hans.html",
-          "htmlSHA256": "73933a9c75d3c82ccf29326e40205e1189db1814397ceb8f1341aacfac55d977"
+          "htmlSHA256": "671da363d8d9c2ffe12ebab3ebc6c5fe373f9a677be7d41f47ac4239f5ed287c"
         },
         "en": {
           "url": "https://hopy11.github.io/iScorer/privacy.en.html",
-          "htmlSHA256": "b46621c96b49d424269aabe06716d5b8e54a43784d903e75c7db496afb8f3ea5"
+          "htmlSHA256": "90f050234561c023d8e70748cd2a3b1f61f4ccb4b63dfedba538e835034c5ae6"
         }
       }
     },
@@ -25,11 +25,11 @@
       "localizations": {
         "zh-Hans": {
           "url": "https://hopy11.github.io/iScorer/terms.zh-Hans.html",
-          "htmlSHA256": "c28aef102545a200c8a3a1e2ab71d2387eee8bf33a157875b8efb226998e62ce"
+          "htmlSHA256": "6281475d1da07fb6cd49783f38b7d54983b2df6f9af78fb3ab7675497460f68b"
         },
         "en": {
           "url": "https://hopy11.github.io/iScorer/terms.en.html",
-          "htmlSHA256": "5dfee8b082125e4f952f83763d151df3be9fb1517f7b684c03de2437863f8a91"
+          "htmlSHA256": "a1daf04d273ce172dd7a65cf51ad51686a2151bea1da6d1d1a333e7c25ea0af8"
         }
       }
     }
