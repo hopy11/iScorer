@@ -1,3 +1,13 @@
+# Scoreward · Current Privacy Policy
+
+The current policy for Scoreward iOS 3.37.727 is effective **December 8, 2026**.
+
+[Privacy Policy in English](https://hopy11.github.io/iScorer/privacy.en.html) · [简体中文隐私政策](https://hopy11.github.io/iScorer/privacy.zh-Hans.html)
+
+---
+
+**Archived policy** — The original text below relates to earlier versions of the app and is retained for reference.
+
 # ScoreWarrior App Privacy Policy
 
 You are welcome to use the ScoreWarrior app (hereinafter referred to as "this app"), which is a self scoring software to help you maintain self-discipline.

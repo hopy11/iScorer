@@ -1,3 +1,13 @@
+# Scoreward · 현행 개인정보 처리방침
+
+Scoreward iOS 3.37.727에 적용되는 현행 개인정보 처리방침은 **2026년 12월 8일**부터 시행됩니다. 공식 전문은 아래에서 영어 또는 중국어 간체로 확인할 수 있습니다.
+
+[영어 개인정보 처리방침](https://hopy11.github.io/iScorer/privacy.en.html) · [중국어 간체 개인정보 처리방침](https://hopy11.github.io/iScorer/privacy.zh-Hans.html)
+
+---
+
+**이전 방침 보관본** — 아래 원문은 이전 버전 앱에 관한 자료이며 참고용으로 보관합니다.
+
 # iScorer App 개인 정보 보호 정책
 
 iScorer App(이하 "이 App")을 사용한 것을 환영합니다. 이 App은 스스로 점수를 매겨 자율성을 유지하는 데 도움을 주는 소프트웨어입니다.

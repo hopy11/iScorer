@@ -1,3 +1,15 @@
+# 分者 · 现行隐私政策
+
+适用于分者 iOS 3.37.727。生效日期为 **2026 年 12 月 8 日**。
+
+[简体中文隐私政策](https://hopy11.github.io/iScorer/privacy.zh-Hans.html) · [Privacy Policy in English](https://hopy11.github.io/iScorer/privacy.en.html)
+
+The current Scoreward policy for iOS 3.37.727 is effective December 8, 2026. The previous policy is archived below.
+
+---
+
+**历史存档**　下方原文适用于旧版分者，仅供查阅历史政策。
+
 # 分者App隐私政策
 
 欢迎您使用 分者App（以下简称“本App”），本App是一款自我打分，帮助您保持自律的一款软件。
